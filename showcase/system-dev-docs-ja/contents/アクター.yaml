@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../definition/schema.yaml
 アクター:
   店員:
     名前: 店員

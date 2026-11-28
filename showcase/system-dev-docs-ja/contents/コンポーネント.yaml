@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=../definition/schema.yaml
+
 # 並び順は依存の向きの逆 (呼ばれる側から)。書籍 と 在庫 が土台で、入荷・販売・棚卸
 # の三つがその上に乗る。ID は連番 (C = component)。
 #

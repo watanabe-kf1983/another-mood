@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../definition/schema.yaml
 tracks:
   # --- Neon After Rain (midori_circuit) ---
   tokyo_standby:

@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../definition/schema.yaml
 用語:
   書籍:
     用語: 書籍

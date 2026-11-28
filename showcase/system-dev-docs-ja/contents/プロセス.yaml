@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=../definition/schema.yaml
+
 # 業務モデル (階層 DFD) のプロセス。親 を持たない P0 が業務全体 (コンテキスト図の
 # 唯一のプロセス)、その子 (P1〜P3) がレベル 1、孫 (P11〜P32) がレベル 2 の葉。
 #

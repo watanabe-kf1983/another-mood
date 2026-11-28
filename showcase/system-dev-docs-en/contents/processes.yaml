@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=../definition/schema.yaml
+
 # The processes of the business model (a levelled DFD). P0, which has no
 # parent_id, is the business as a whole (the only process of the context
 # diagram); its children (P1–P3) are level 1 and its grandchildren (P11–P32)
