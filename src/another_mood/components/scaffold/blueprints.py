@@ -25,6 +25,12 @@ INDEX_FILE = "index.yaml"
 # violate the dependency rule: components may only depend on shared).
 MANIFEST_FILENAME = "sbdb.yaml"
 SBDB_VERSION = 1
+# Where the schema of a generated manifest is published. Kept in sync with
+# the `$id` of the built-in manifest schema.
+MANIFEST_SCHEMA_ADDRESS = (
+    "https://watanabe-kf1983.github.io/another-mood"
+    f"/schemas/{SBDB_VERSION}/manifest-schema.yaml"
+)
 README_FILENAME = "README.md"
 
 
@@ -125,6 +131,7 @@ def _generate_manifest(project_dir: Path) -> str:
     yaml.default_flow_style = False
     yaml.sort_base_mapping_type_on_output = False  # type: ignore[assignment]
     out = io.StringIO()
+    out.write(f"# yaml-language-server: $schema={MANIFEST_SCHEMA_ADDRESS}\n\n")
     yaml.dump(  # type: ignore[no-untyped-call]
         {
             "sbdb_version": SBDB_VERSION,
