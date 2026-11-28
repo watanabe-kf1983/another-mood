@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/view-schema.yaml
+
 # The front page's featured albums with each album record attached -
 # exercises ``from:`` naming a collection inside a top-level singleton
 # (``catalog.featured``), which reads like any top-level collection.

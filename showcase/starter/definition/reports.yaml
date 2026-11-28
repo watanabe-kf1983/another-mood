@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/reports-schema.yaml
+
 # Report output configuration. See the Another Mood docs on paging.
 #
 # `file_per:` lists ObjectType IDs whose nodes are split into separate

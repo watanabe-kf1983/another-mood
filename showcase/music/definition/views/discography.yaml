@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/view-schema.yaml
+
 # Each album with its tracks and its optional liner-note prose attached -
 # exercises the ``join:`` list form mixing a nested attach with a
 # ``preserve_empty`` singleton flatten. ``sort`` puts the albums in release

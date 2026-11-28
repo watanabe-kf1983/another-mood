@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/view-schema.yaml
+
 # 要求仕様書の木。文書の中に描くものはすべてこの木の葉にコピーし、リンクもコピーへ
 # 張る: リンクの着地先はデータ木上の位置で決まるので、元のエンティティ (どこにも
 # 描かれない) へ張っても着地しない。prose も同じで、章の文章は章の下にコピーする。

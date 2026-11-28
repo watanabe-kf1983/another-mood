@@ -318,6 +318,12 @@ At build time every blob is copied verbatim to `blob/<id>` under each edition's 
 
 Everything above is a prose explanation of the meta-schema (schema-schema). The strict specification is the YAML at [`./schemas/schema-schema.yaml`](./schemas/schema-schema.yaml).
 
+Open `definition/schema.yaml` with this comment, and editors built on [yaml-language-server](https://github.com/redhat-developer/yaml-language-server) validate and complete it as you type:
+
+```yaml
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/schema-schema.yaml
+```
+
 ## Full content-schema
 
 The built-in schema that defines the structure of the [prose](#built-in-schema-prose) and [blob](#built-in-schema-blob) entities. The canonical specification is the YAML at [`./schemas/content-schema.yaml`](./schemas/content-schema.yaml).

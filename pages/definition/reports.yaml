@@ -1,2 +1,4 @@
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/reports-schema.yaml
+
 # A single page: the gallery is the whole report.
 file_per: []

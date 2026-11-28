@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../definition/schema.yaml
+
 terms:
   book:
     term: Book

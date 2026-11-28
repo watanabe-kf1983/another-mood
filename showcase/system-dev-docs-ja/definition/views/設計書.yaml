@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/view-schema.yaml
+
 # 設計書の木。要求仕様書.yaml と同じく、文書の中に描くものはすべてこの木の葉に
 # コピーし、リンクもコピーへ張る。要求仕様書が描くもの (ユースケース、用語、要求)
 # へのリンクは、要求仕様書の木のコピーへ張る。

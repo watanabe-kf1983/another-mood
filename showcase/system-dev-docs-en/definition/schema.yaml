@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/schema-schema.yaml
+
 # References (x-ref) point one way only: downstream (the sources of the SDD)
 # → upstream (the sources of the SRS). The upstream definitions are closed
 # without knowing the downstream ones, so that the requirements data is not

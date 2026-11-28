@@ -108,6 +108,19 @@ class TestScaffoldManifest:
             },
         }
 
+    def test_manifest_opens_with_schema_comment(
+        self, template: Path, tmp_path: Path
+    ) -> None:
+        target = tmp_path / "proj"
+
+        scaffold_project(template, target)
+
+        first_line = (target / "sbdb.yaml").read_text(encoding="utf-8").splitlines()[0]
+        assert first_line == (
+            "# yaml-language-server: $schema="
+            "https://watanabe-kf1983.github.io/another-mood/schemas/1/manifest-schema.yaml"
+        )
+
     def test_template_manifest_not_copied(self, template: Path, tmp_path: Path) -> None:
         """The template's own manifest names the template, not the new project."""
         (template / "sbdb.yaml").write_text(

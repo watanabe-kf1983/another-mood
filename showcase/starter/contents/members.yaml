@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../definition/schema.yaml
+
 members:
   alice:
     name: Alice
