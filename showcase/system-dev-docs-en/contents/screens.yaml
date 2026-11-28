@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=../definition/schema.yaml
+
 # The order is the menu first, then the order of the use cases (the business
 # chronology). The screen list is drawn in this order and the states of the
 # screen flow diagram are declared in it too. IDs are a running number after

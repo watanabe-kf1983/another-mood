@@ -242,6 +242,21 @@ Keywords that exist in JSON Schema draft 2020-12 but are rejected by the meta-sc
 
 **Completeness**: every `type: object` must either enumerate its keys (`properties` with `additionalProperties: false`) or be a map (`additionalProperties: <schema>`), and every `type: array` must declare `items`. A bare `type: object` is rejected — there is no free-form object in this language. Data with no fixed shape belongs in a `string` attribute.
 
+## Tip: naming the schema in a content file
+
+A content file can name the schema it follows in a comment on its first line. The path is relative to the content file:
+
+```yaml
+# yaml-language-server: $schema=../definition/schema.yaml
+users:
+  alice:
+    name: Alice
+```
+
+Editors built on [yaml-language-server](https://github.com/redhat-developer/yaml-language-server) read the comment and validate and complete the file as you type; anyone else opening the file learns where its schema is. Another Mood ignores the comment, and it is optional.
+
+This works because each content file is validated against the schema on its own. An editor checks the shape of one file only: references between records ([`x-ref`](#entity-references-x-ref)) are checked by `mood build`.
+
 ## Built-in schema: prose
 
 Markdown files under `contents/` (`.md`, case-insensitive) are automatically normalized according to the **built-in prose schema**, without requiring a user-declared schema. One file = one record, all collected into the `prose` entity.

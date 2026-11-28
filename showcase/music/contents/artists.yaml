@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../definition/schema.yaml
 artists:
   midori_circuit:
     name: Midori Circuit

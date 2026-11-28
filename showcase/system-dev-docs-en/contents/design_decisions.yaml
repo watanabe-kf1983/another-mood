@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=../definition/schema.yaml
+
 # The order is the order of listing: how data is held (D01–D03), how the
 # business is handled (D04–D05), conventions (D06), and the structure of the
 # software (D07–D08). IDs are a running number. basis_requirements name

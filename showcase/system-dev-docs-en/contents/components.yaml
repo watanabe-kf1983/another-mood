@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=../definition/schema.yaml
+
 # The order is the reverse direction of dependency (the called side first).
 # Books and Stock are the foundation, and Receiving, Sales and Stocktaking sit
 # on top of them. IDs are a running number (C = component).

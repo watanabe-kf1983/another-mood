@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../definition/schema.yaml
 labels:
   amber_records:
     name: Amber Records

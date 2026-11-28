@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=../definition/schema.yaml
+
 # The external entities of the business model (the parties outside the boundary
 # of the business). Their boundary differs from that of the system's actors
 # (clerk / owner / payment service): the clerk and the owner are inside the

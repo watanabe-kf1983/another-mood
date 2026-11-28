@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=../definition/schema.yaml
+
 # 並び順は業務の時系列 (マスタ登録 → 入荷 → 販売 → 棚卸 → 照会)。
 # 要求仕様書の主要機能と機能要求の節、設計書の CRUD マトリクスの行はこの順で描く。
 #

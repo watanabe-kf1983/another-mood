@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=../definition/schema.yaml
+
 # The order is resources (book / supplier) first, then events in order of
 # creation (delivery → sale → stocktake). The entity list and the columns of
 # the CRUD matrix are drawn in this order. IDs are the names in snake case

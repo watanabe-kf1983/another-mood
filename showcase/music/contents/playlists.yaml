@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../definition/schema.yaml
 playlists:
   staff_picks:
     name: Staff Picks

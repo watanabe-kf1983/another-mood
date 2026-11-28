@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../definition/schema.yaml
 catalog:
   title: Music Catalog
   maintainer: The editorial desk

@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../definition/schema.yaml
 actors:
   clerk:
     name: Clerk

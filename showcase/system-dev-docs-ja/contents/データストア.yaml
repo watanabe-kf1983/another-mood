@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=../definition/schema.yaml
+
 # 業務モデルのデータストア (業務が読み書きする台帳・記録)。設計書の論理データ
 # モデルのエンティティはこれを実装する。ID は表示名と同じ。
 データストア:
