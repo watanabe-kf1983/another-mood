@@ -63,3 +63,9 @@ A split page is written at its **anchor-derived path** under the edition's outpu
 ## Schema
 
 The schema is mirrored at [schemas/reports-schema.yaml](schemas/reports-schema.yaml) for direct reference.
+
+Open `definition/reports.yaml` with this comment, and editors built on [yaml-language-server](https://github.com/redhat-developer/yaml-language-server) validate and complete it as you type:
+
+```yaml
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/reports-schema.yaml
+```

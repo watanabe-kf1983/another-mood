@@ -26,3 +26,11 @@ Both version fields are checked at the start of every build.
 ## Schema
 
 The schema is mirrored at [schemas/manifest-schema.yaml](schemas/manifest-schema.yaml) for direct reference.
+
+Open `sbdb.yaml` with this comment, and editors built on [yaml-language-server](https://github.com/redhat-developer/yaml-language-server) validate and complete it as you type:
+
+```yaml
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/manifest-schema.yaml
+```
+
+A generated manifest already has it.

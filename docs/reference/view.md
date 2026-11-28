@@ -438,3 +438,9 @@ handbook:
 ## Full view-schema
 
 The schema that constrains the form of view files. The canonical specification is the YAML at [`./schemas/view-schema.yaml`](./schemas/view-schema.yaml).
+
+Open a view file with this comment, and editors built on [yaml-language-server](https://github.com/redhat-developer/yaml-language-server) validate and complete it as you type:
+
+```yaml
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/view-schema.yaml
+```
