@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/view-schema.yaml
+
 # One row per edge of the dependency graph. `dependsOn` is a string
 # array, so the top-level flatten unwinds it before the joins can match
 # on it. Both ends are joined back to `components` for their names —

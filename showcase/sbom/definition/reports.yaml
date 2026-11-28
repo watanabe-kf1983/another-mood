@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/reports-schema.yaml
+
 # Each component and the generation steps get a page of their own; the
 # component tables and the license ledger stay on index.md.
 file_per:

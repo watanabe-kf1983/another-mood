@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/schema-schema.yaml
+
 # Receives the CycloneDX SBOM after the jq step in contents/generating.md:
 # the envelope (bomFormat, specVersion, metadata.tools, ...) is stripped and
 # `bom-ref` is renamed to `ref`. Everything else is the generator's output

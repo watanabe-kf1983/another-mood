@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/view-schema.yaml
+
 # An intermediate view for looking up the use cases an actor is involved in.
 # A join's `on` cannot reach into a nested list (use_cases.actors[]), so a view
 # flattened to one row per (use case, actor) is put in between first. It is

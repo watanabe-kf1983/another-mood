@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/view-schema.yaml
 active_members:
   from: members
   where:

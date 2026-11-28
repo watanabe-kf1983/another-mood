@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/view-schema.yaml
+
 # The tree of the SDD. As in srs.yaml, everything drawn inside the document is
 # copied to a leaf of this tree and links are made to the copies. Links to
 # what the SRS draws (use cases, terms, requirements) are made to the copies

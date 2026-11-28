@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/reports-schema.yaml
+
 # Two editions of the same data, differing only in `file_per` (which nodes
 # get a page of their own).
 #

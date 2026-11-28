@@ -1,3 +1,5 @@
+# yaml-language-server: $schema=https://watanabe-kf1983.github.io/another-mood/schemas/1/reports-schema.yaml
+
 # Report output configuration. See the Another Mood docs on paging.
 #
 # This report ships two editions (form B): each is published side by side
