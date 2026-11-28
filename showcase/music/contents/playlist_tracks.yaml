@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../definition/schema.yaml
+
 playlist_tracks:
   - { playlist_id: staff_picks, track_id: after_rain,         position: 1 }
   - { playlist_id: staff_picks, track_id: estuary_mirror,     position: 2 }

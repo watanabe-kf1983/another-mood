@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../definition/schema.yaml
+
 genres:
   # Top-level genres (no parent_id)
   rock:

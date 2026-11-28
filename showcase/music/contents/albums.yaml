@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../definition/schema.yaml
+
 albums:
   neon_after_rain:
     title: Neon After Rain
