@@ -8,7 +8,7 @@ Terms used in this chapter:
 - **generation** — a version of the format. The integer written in `sbdb_version`, corresponding to Rust's edition or Kubernetes' apiVersion
 - **minimum version** — the lowest version of the tool needed to process this project. Written in `tools.another-mood.minimum_version`
 - **strict parsing** — when the input holds something unknown to the vocabulary the tool defines, raising an error rather than silently skipping it
-- **contract surface** — one of the areas that make up the format: schema, views, prose, templates, layout, manifest ([what `sbdb_version` speaks for](#sbdb_version-is-one-integer-for-the-whole-format-and-does-not-rise-when-the-tools-contract-breaks))
+- **contract surface** — one of the areas that make up the format: schema, views, reports, prose, templates, layout, manifest ([what `sbdb_version` speaks for](#sbdb_version-is-one-integer-for-the-whole-format-and-does-not-rise-when-the-tools-contract-breaks))
 - **silent corruption** — broken output produced without an error
 - **`definition/` / `contents/`** — the project's two directories. The former holds the schema, views, and templates; the latter holds the data (Source layout in `docs/reference/cli.md`)
 - **author / operator / user** — [Role terms](../index.md#role-terms)
@@ -50,6 +50,7 @@ The contract surfaces that make up the format are as follows. Whether a change i
 |---|---|
 | schema | What can be written in `definition/schema.yaml` (bound by the tool's `resources/schemas/schema-schema.yaml`) |
 | view | What can be written in a view definition (likewise `view-schema.yaml`) |
+| reports | What can be written in `definition/reports.yaml` (likewise `reports-schema.yaml`) |
 | parser/prose | The interpretation of Markdown files: how headings and links in the body are read, and the schemas of the built-in prose / blob |
 | template | The vocabulary callable from templates (filters, tags, functions) |
 | layout | The placement within the project (`definition/` / `contents/`) |
@@ -91,17 +92,27 @@ Ranges and operators are not accepted. Every system where a build tool reads a m
 
 ### Unknown input is an error, not silently skipped
 
-If there is unknown input in the vocabulary the tool defines (schema keys, view definition operators, template tags / filters / functions, manifest keys), it is an error. This property is kept when features are added. It is the last line of defense for a user who has not declared, or has not updated, the version ([division of work](#three-things-make-an-old-new-mismatch-fail-loudly-the-generation-declaration-the-minimum-version-declaration-and-strict-parsing)).
+If there is unknown input in the vocabulary the tool defines (schema keys, view definition operators, reports keys, template tags / filters / functions, manifest keys), it is an error. This property is kept when features are added. It is the last line of defense for a user who has not declared, or has not updated, the version ([division of work](#three-things-make-an-old-new-mismatch-fail-loudly-the-generation-declaration-the-minimum-version-declaration-and-strict-parsing)).
 
 Who handles it, per contract surface:
 
 | Contract surface | Treatment of unknown input |
 |---|---|
-| schema / view | Rejected by the side that validates schema and view definitions (the tool's meta-schemas). The keys of contents are decided by the user's `schema.yaml`, and whether unknown keys are rejected depends on how it is written, so they are not the tool's vocabulary |
+| schema / view / reports | Rejected by the side that validates schema, view, and reports definitions (the tool's meta-schemas). The keys of contents are decided by the user's `schema.yaml`, and whether unknown keys are rejected depends on how it is written, so they are not the tool's vocabulary |
 | parser/prose | Not covered. The body is free Markdown, and unknown input cannot be told from body text. Added embedded syntax passes as body text too, so on this surface alone both additions and changes of meaning are left to the generation |
 | template | Calling an unknown tag, filter, or function is an error. Merely referring to an undefined name, however, yields empty. That is for ease of writing names that come from the user's data (kinds of data and attributes), not a hole in compatibility. The names the tool adds are functions and filters to be called, so calling one that an older tool does not know raises an unknown-name error |
 | layout | Directly under `definition/` only known entries may exist. The project root shares space with `.git` and `README.md`, so it is not checked. Inside `definition/views/` is covered by view validation, and `definition/templates/` is an open namespace the user names, so the depth of the check stops at the top level |
 | manifest | Rejected at load time |
+
+## Published schemas
+
+### A generation's schemas are published at one address and change only by compatible additions
+
+The schemas that bind the files a project author writes (schema, view, reports, manifest) are published at `https://watanabe-kf1983.github.io/another-mood/schemas/<generation>/`. Each declares that address as its `$id`, and project files name it in a first-line comment.
+
+There is one set per generation, with no copy per release. The generation rises only when a meaning changes, so within a generation a published schema changes only by compatible additions.
+
+The address (the generation directory and the file names under it) stays after the tool drops the generation, because projects keep pointing at it.
 
 ## Location and role
 

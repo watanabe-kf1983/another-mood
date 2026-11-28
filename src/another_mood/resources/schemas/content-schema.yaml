@@ -1,5 +1,9 @@
 # Merged with the user's schema.yaml at validation time so that all
 # content files are validated uniformly.
+#
+# Unlike the other built-in schemas, this one declares no `$id` and is not
+# published: it is written in the schema language users write, which rejects
+# `$id`, and no project file points at it.
 
 title: ContentSchema
 description: >-
