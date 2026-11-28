@@ -1,6 +1,8 @@
 # $ref / $defs are used here for recursion, but are not available to
 # user-defined schemas (only the keywords listed under jsonSchemaSubset are).
 
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: https://watanabe-kf1983.github.io/another-mood/schemas/1/schema-schema.yaml
 title: SchemaSchema
 description: >-
   Meta-schema validating the user's definition/schema.yaml. The accepted

@@ -1,3 +1,5 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: https://watanabe-kf1983.github.io/another-mood/schemas/1/reports-schema.yaml
 title: ReportsSchema
 description: >-
   Validates the user's definition/reports.yaml. The file
