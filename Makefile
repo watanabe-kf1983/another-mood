@@ -32,6 +32,13 @@ build-projects:
 # showcase under showcase/<name>/. The gallery is one page, lifted out of its
 # build's edition directory so that visitors land on it rather than on the
 # cover that a build puts at its root.
+#
+# The built-in schemas that declare an `$id` go under schemas/<sbdb_version>/,
+# the address their `$id` names and that project files point at in their
+# first-line comments; the directory here has to agree with those `$id`s.
+# Projects in the wild keep pointing at a generation's address after this
+# tool stops supporting it, so a generation's directory is never dropped
+# from the site.
 pages:
 	rm -rf _site && mkdir _site
 	uv run mood build pages --var git_commit_id=$$(git rev-parse --short HEAD)
@@ -40,6 +47,8 @@ pages:
 		echo "uv run mood build showcase/$$name --site-dir _site/showcase/$$name"; \
 		uv run mood build showcase/$$name --site-dir _site/showcase/$$name || exit 1; \
 	done
+	mkdir -p _site/schemas/1
+	cp $$(grep -l '^\$$id:' src/another_mood/resources/schemas/*.yaml) _site/schemas/1/
 
 upgrade-deps:
 	scripts/upgrade_deps.sh
